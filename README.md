@@ -44,5 +44,4 @@
 Uber generates large volumes of ride data, but without a centralized dashboard it is difficult to track revenue performance, payment preferences, customer contribution, and ride trends. This project solves the problem by converting raw data into clear, actionable insights using an interactive Power BI dashboard.
 
 7. Screenshot
-   https://github.com/Gunjan200/power_bi_Project/blob/main/UBER%20Ride%20Analysis.png
-   
+   https://github.com/LikeABoss32/UBER-RIDE-ANALAYSIS-DASHBOARD/blob/main/UBER%20Ride%20Analysis.png
